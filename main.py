@@ -1,4 +1,4 @@
-# cd .\__LORA\Expense_Tracker_MCP
+# cd .\__LORA\Remote_Server
 #  .\.venv\Scripts\Activate.ps1
 # Run MCP Inspector : uv run fastmcp dev inspector main.py:mcp
 # Run MCP server : fastmcp run main.py --transport http --host 0.0.0.0 --port 8000 OR uv run main.py
